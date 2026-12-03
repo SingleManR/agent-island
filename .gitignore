@@ -1,0 +1,7 @@
+node_modules/
+dist/
+app/
+src-tauri/target/
+.build-tools/
+*.log
+.DS_Store
